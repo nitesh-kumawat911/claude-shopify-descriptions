@@ -1,0 +1,47 @@
+[
+  {
+    "name": "Handwoven Cotton Throw Blanket",
+    "category": "Home Decor / Soft Furnishings",
+    "price": "₹2,499",
+    "audience": "shoppers who love cosy, artisanal home decor",
+    "tone": "warm and premium",
+    "features": [
+      "100% handwoven organic cotton",
+      "Made by artisan weavers in Rajasthan",
+      "Reversible two-tone design",
+      "Machine washable, gets softer with every wash",
+      "Size: 130cm x 170cm"
+    ],
+    "seo_keywords": ["handwoven cotton blanket", "organic cotton throw", "artisan home decor"]
+  },
+  {
+    "name": "Reusable Cloth Diaper - Day & Night",
+    "category": "Baby Care",
+    "price": "₹699",
+    "audience": "new parents looking for eco-friendly baby products",
+    "tone": "friendly and reassuring",
+    "features": [
+      "Adjustable snaps fit newborn to toddler",
+      "Super-absorbent bamboo insert included",
+      "Leak-proof outer layer",
+      "Soft, rash-free inner lining",
+      "Washable and reusable up to 300 times"
+    ],
+    "seo_keywords": ["reusable cloth diaper", "eco friendly diaper", "washable baby diaper"]
+  },
+  {
+    "name": "Minimalist Leather Card Wallet",
+    "category": "Accessories / Menswear",
+    "price": "₹1,299",
+    "audience": "professionals who prefer slim, premium everyday carry",
+    "tone": "sleek and confident",
+    "features": [
+      "Full-grain genuine leather",
+      "Holds up to 6 cards plus folded notes",
+      "RFID-blocking lining",
+      "Slim 8mm profile",
+      "Ages beautifully with a natural patina"
+    ],
+    "seo_keywords": ["slim leather wallet", "minimalist card holder", "rfid wallet for men"]
+  }
+]

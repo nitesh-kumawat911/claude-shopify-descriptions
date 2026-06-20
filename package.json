@@ -1,0 +1,26 @@
+{
+  "name": "claude-shopify-descriptions",
+  "version": "1.0.0",
+  "description": "Generate SEO-friendly Shopify product descriptions in bulk using the Claude API.",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "demo": "node src/index.js data/products.sample.json"
+  },
+  "keywords": [
+    "shopify",
+    "claude",
+    "anthropic",
+    "product-description",
+    "ai",
+    "ecommerce",
+    "seo"
+  ],
+  "author": "Nitesh Kumawat <niteshkumawat911@gmail.com>",
+  "license": "MIT",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.40.0",
+    "dotenv": "^16.4.5"
+  }
+}
